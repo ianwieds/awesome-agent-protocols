@@ -207,6 +207,7 @@ Agent protocols are the shared wire formats and file conventions that let AI age
 - [Announcing the Agent2Agent Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) - Google launch post that explains the design principles behind A2A.
 - [Bring Your Own Agent to Zed](https://zed.dev/blog/bring-your-own-agent-to-zed) - Zed launch post that introduces the Agent Client Protocol.
 - [Equipping Agents for the Real World with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) - Anthropic engineering post on how skills load in stages.
+- [GitHub's Agent Host Protocol](https://www.grep.tips/articles/agent-host-protocol) - Explainer on moving coding-agent sessions out of the editor into a separate host process.
 - [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) - Anthropic launch post for MCP.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - Microsoft course on MCP with examples in several languages.
 - [W3C AI Agent Protocol Community Group](https://www.w3.org/community/agentprotocol/) - W3C group working on open protocols for agent discovery, identity and messaging.
